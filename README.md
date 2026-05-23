@@ -1,2 +1,5 @@
-# vibe-coding
-Vibe coding project — AI Chat Frontend (Next.js + Vercel AI SDK)
+Vibe Coding
+
+AI Chat Frontend — Next.js + Vercel AI SDK
+
+Powered by DeepSeek API
